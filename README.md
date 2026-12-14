@@ -1,6 +1,6 @@
 ## What is Pearl API?
 
-Pearl API empowers your applications and websites with advanced AI capabilities—plus a unique layer of accuracy and trust by connecting users directly with a global network of over 12,000 real human experts across hundreds of categories. With Pearl, you can:
+Pearl API empowers your applications and websites with advanced AI capabilities—plus a unique layer of accuracy and trust by connecting users directly with a global network of over 20,000 real human experts across hundreds of categories. With Pearl, you can:
 
 - Seamlessly ask complex or sensitive questions to credentialed professionals in law, medicine, finance, technology, education, and more.
 - Offer users a blended experience: AI for speed and scale, human experts for accuracy, nuance, and peace of mind.
